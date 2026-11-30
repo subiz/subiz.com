@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "fetched": 1794569041116,
-  "updated": 1794569041116,
+  "fetched": 1796031377380,
+  "updated": 1796031377380,
   "entries": [
     {
       "mimeType": "application/vnd.google-apps.document",
@@ -11,7 +11,7 @@
       "id": "1-LzATvsT-nKg9-7a6l80iWoYMklYyPClcdlF3NUkN1A",
       "name": "3. Quản lý nhiều website",
       "modifiedTime": "2026-10-22T10:16:41.749Z",
-      "version": "396",
+      "version": "397",
       "path_lower": "/1000 Tổng hợp/3-quan-ly-nhieu-website"
     },
     {
@@ -33,7 +33,7 @@
       "id": "1-bauw9Es2Zf3jpxy_pQdkwrEptR_ndIIC9GxhJD9VZA",
       "name": "1. Tích hợp đầu số",
       "modifiedTime": "2026-01-09T03:39:43.469Z",
-      "version": "996",
+      "version": "1004",
       "path_lower": "/_90 Tổng đài điện thoại/1-tich-hop-dau-so"
     },
     {
@@ -55,7 +55,7 @@
       "id": "10CQaOZjfB9Gf3JQjW_kag6OttGqHS3Uofe-Lsl0FdaY",
       "name": "10. Chatbot kịch bản",
       "modifiedTime": "2026-05-23T06:52:13.161Z",
-      "version": "649",
+      "version": "652",
       "path_lower": "/50 Tự động hóa/10-chatbot-kich-ban"
     },
     {
@@ -77,7 +77,7 @@
       "id": "11VmBLQspI0hluQIDggLRWEI3LTRWU6ZLo6X9sk9K5jE",
       "name": "_10. Kết nối website",
       "modifiedTime": "2026-10-01T09:39:25.779Z",
-      "version": "651",
+      "version": "656",
       "path_lower": "/20 Tích hợp kênh tương tác/10-ket-noi-website"
     },
     {
@@ -99,7 +99,7 @@
       "id": "14kVK3k17831FEsIg7Z3kQth47VIfTdZgUezR22x8C4I",
       "name": "85. Google Business",
       "modifiedTime": "2026-10-22T08:58:10.919Z",
-      "version": "358",
+      "version": "360",
       "path_lower": "/20 Tích hợp kênh tương tác/85-google-business"
     },
     {
@@ -109,8 +109,8 @@
       ],
       "id": "14nyRVJK0jYWWXpiy_49z8xbSQL90h64S1nWce9Ix4Ng",
       "name": "2 Rule phân phối",
-      "modifiedTime": "2026-10-22T04:44:30.177Z",
-      "version": "523",
+      "modifiedTime": "2026-11-30T08:35:06.263Z",
+      "version": "530",
       "path_lower": "/40 Quản lý làm việc nhóm/2-rule-phan-phoi"
     },
     {
@@ -318,8 +318,8 @@
       ],
       "id": "1IppYCSG_o3O8C2H3upyKoGrSmMgXkw8SBngFcbafZYA",
       "name": "11. Khắc phục sự cố",
-      "modifiedTime": "2026-11-13T09:05:55.729Z",
-      "version": "682",
+      "modifiedTime": "2026-11-26T06:53:42.310Z",
+      "version": "691",
       "path_lower": "/30 Tư vấn khách hàng/11-khac-phuc-su-co"
     },
     {
@@ -363,7 +363,7 @@
       "id": "1JmmlbduWflapsxg349UEsqIWYiri2qsTkJ2v0Pn78LQ",
       "name": "1. Quản lý hội thoại",
       "modifiedTime": "2026-08-03T09:34:25.441Z",
-      "version": "1153",
+      "version": "1155",
       "path_lower": "/30 Tư vấn khách hàng/1-quan-ly-hoi-thoai"
     },
     {
@@ -374,7 +374,7 @@
       "id": "1K0bpRZmSKc3zFZpmi9vgWdImVOa5XtZ2gmA9BmvVNPo",
       "name": "6.1 Thống kê lượng người dùng",
       "modifiedTime": "2025-12-17T08:29:38.829Z",
-      "version": "194",
+      "version": "195",
       "path_lower": "/80 Thống kê báo cáo/6-1-thong-ke-luong-nguoi-dung"
     },
     {
@@ -451,7 +451,7 @@
       "id": "1NzA5NJoiel5stwjQmct8cJMD_zQZGyOOBOH2-x0vpmI",
       "name": "6.2 Thống kê hội thoại",
       "modifiedTime": "2026-08-22T09:01:31.523Z",
-      "version": "288",
+      "version": "291",
       "path_lower": "/80 Thống kê báo cáo/6-2-thong-ke-hoi-thoai"
     },
     {
@@ -473,7 +473,7 @@
       "id": "1OdHzD1ypMK04ZaPeDe9WZFdztesSjeaHbelvFjaONcM",
       "name": "_4. Chiến dịch telesales",
       "modifiedTime": "2026-01-08T09:03:13.432Z",
-      "version": "190",
+      "version": "193",
       "path_lower": "/_90 Tổng đài điện thoại/4-chien-dich-telesales"
     },
     {
@@ -517,7 +517,7 @@
       "id": "1Qp44L-fB2FduHyvHxP8_G4Scip72z3BHPbG_iUghawc",
       "name": "_8. Xử lý lỗi trên Fanpage",
       "modifiedTime": "2026-01-13T11:36:34.823Z",
-      "version": "214",
+      "version": "215",
       "path_lower": "/30 Tư vấn khách hàng/8-xu-ly-loi-tren-fanpage"
     },
     {
@@ -528,7 +528,7 @@
       "id": "1RZ6IzxH8vwlJLjVO84iWmKNy-kbps4M15iNmUU-iojY",
       "name": "55. Instagram",
       "modifiedTime": "2026-10-22T08:13:07.634Z",
-      "version": "302",
+      "version": "304",
       "path_lower": "/20 Tích hợp kênh tương tác/55-instagram"
     },
     {
@@ -550,7 +550,7 @@
       "id": "1Sp0FEOMowB_aPuTOfsJ49AEAKdu9NbG26Dl78zqo3c8",
       "name": "4. Quản lý nhiều Fanpage",
       "modifiedTime": "2026-10-22T09:56:21.753Z",
-      "version": "461",
+      "version": "463",
       "path_lower": "/1000 Tổng hợp/4-quan-ly-nhieu-fanpage"
     },
     {
@@ -605,7 +605,7 @@
       "id": "1VXMvo1sJiWr9ydHrwVaH_H7HWzqK8PHlVez7KhDyDPQ",
       "name": "3. Khách hàng tiềm năng",
       "modifiedTime": "2026-09-16T08:11:27.631Z",
-      "version": "600",
+      "version": "601",
       "path_lower": "/60 Quản lý khách hàng/3-khach-hang-tiem-nang"
     },
     {
@@ -626,8 +626,8 @@
       ],
       "id": "1VkTsSfxgC6PHI5p00FB9RFS83PAI5RZ8dExeYScEvao",
       "name": "11. Webhook tích hợp CRM",
-      "modifiedTime": "2026-10-23T08:03:00.899Z",
-      "version": "300",
+      "modifiedTime": "2026-11-14T07:18:19.700Z",
+      "version": "306",
       "path_lower": "/110 Ứng dụng nâng cao/11-webhook-tich-hop-crm"
     },
     {
@@ -660,7 +660,7 @@
       "id": "1WW0MUn-__4E1CR_puSrvJHefB4JyHjJBxkDXioeAgNo",
       "name": "2. Hồ sơ khách hàng",
       "modifiedTime": "2026-10-08T10:09:23.469Z",
-      "version": "870",
+      "version": "873",
       "path_lower": "/60 Quản lý khách hàng/2-ho-so-khach-hang"
     },
     {
@@ -704,7 +704,7 @@
       "id": "1YswrS9uZ8Bjwuod82X-WOmNUo2lSQoWXrDyAuKGeny4",
       "name": "80. Email",
       "modifiedTime": "2026-10-22T08:57:21.948Z",
-      "version": "600",
+      "version": "602",
       "path_lower": "/20 Tích hợp kênh tương tác/80-email"
     },
     {
@@ -737,7 +737,7 @@
       "id": "1_bJYBgDYFk8MtN2MBxR54oUSj3_GYhbJLrpjHnr9_tM",
       "name": "2. Sử dụng tổng đài",
       "modifiedTime": "2025-11-05T08:29:40.964Z",
-      "version": "471",
+      "version": "474",
       "path_lower": "/_90 Tổng đài điện thoại/2-su-dung-tong-dai"
     },
     {
@@ -769,8 +769,8 @@
       ],
       "id": "1aSXnbxGmRPQQt_cZO6WK-L9Y33xxZ5Rhbkfv3twTshc",
       "name": "2. Email Marketing",
-      "modifiedTime": "2026-05-07T07:23:57.120Z",
-      "version": "285",
+      "modifiedTime": "2026-11-30T08:34:00.869Z",
+      "version": "293",
       "path_lower": "/100 Marketing/2-email-marketing"
     },
     {
@@ -781,7 +781,7 @@
       "id": "1b8lgf7z_1lIT3W9HHMYzD0Jd_L3ElHL6ChKHrnCyqKc",
       "name": "5.2 Đơn hàng",
       "modifiedTime": "2026-04-06T07:42:26.203Z",
-      "version": "280",
+      "version": "282",
       "path_lower": "/70 Quản lý đơn hàng/5-2-don-hang"
     },
     {
@@ -847,7 +847,7 @@
       "id": "1dwAnTeee-sYbRKXQGDmXsI1zLJhYPzQ5243Q8y6M7Lg",
       "name": "30. Popup",
       "modifiedTime": "2026-04-15T07:07:20.621Z",
-      "version": "493",
+      "version": "495",
       "path_lower": "/50 Tự động hóa/30-popup"
     },
     {
@@ -869,7 +869,7 @@
       "id": "1ebLIv_OYdwyhfxliqu2QY7r2DUVHdYqVNBy3gc0c8JM",
       "name": "1. Kết nối bảng hỏi website",
       "modifiedTime": "2026-10-22T08:59:27.521Z",
-      "version": "483",
+      "version": "485",
       "path_lower": "/110 Ứng dụng nâng cao/1-ket-noi-bang-hoi-website"
     },
     {
@@ -923,8 +923,8 @@
       ],
       "id": "1fzoGVEC-SUMUNq4WwpL6z7dAIFH0DPkVYtv6bAUvcz4",
       "name": "65. Tổng đài",
-      "modifiedTime": "2026-10-22T08:49:23.125Z",
-      "version": "454",
+      "modifiedTime": "2026-11-30T09:03:22.760Z",
+      "version": "460",
       "path_lower": "/20 Tích hợp kênh tương tác/65-tong-dai"
     },
     {
@@ -957,7 +957,7 @@
       "id": "1hGcbZOEllQ9LgCU3X1H8EwNjqGHXZ_t01NWidTnkNEk",
       "name": "10. Tích hợp app mobile",
       "modifiedTime": "2026-01-08T09:38:43.228Z",
-      "version": "136",
+      "version": "137",
       "path_lower": "/1000 Tổng hợp/10-tich-hop-app-mobile"
     },
     {
@@ -978,8 +978,8 @@
       ],
       "id": "1iST9WO60WIO9bQvCWd14itDnj5RFqZXmoREAjoxXuuI",
       "name": "8. Phiếu ghi (ticket)",
-      "modifiedTime": "2026-03-16T02:12:58.074Z",
-      "version": "255",
+      "modifiedTime": "2026-11-30T08:36:03.023Z",
+      "version": "263",
       "path_lower": "/40 Quản lý làm việc nhóm/8-phieu-ghi-ticket"
     },
     {
@@ -990,7 +990,7 @@
       "id": "1jCYIsarPIgVlc43DW_TKXcBbFCok1-PgkJgG0t0dJfo",
       "name": "5. Nhắc việc",
       "modifiedTime": "2026-01-29T10:12:07.668Z",
-      "version": "282",
+      "version": "283",
       "path_lower": "/30 Tư vấn khách hàng/5-nhac-viec"
     },
     {
@@ -1000,8 +1000,8 @@
       ],
       "id": "1jhEW1r0WbeKS5mkWO6i0riftV6gWWtiJ2Lr3iEDKlSw",
       "name": "Giao tài khoản Zalo cá nhân cho 1 nhân viên phụ trách",
-      "modifiedTime": "2026-10-22T09:02:23.506Z",
-      "version": "104",
+      "modifiedTime": "2026-11-18T03:43:02.060Z",
+      "version": "113",
       "path_lower": "/1000 Tổng hợp/giao-tai-khoan-zalo-ca-nhan-cho-1-nhan-vien-phu-trach"
     },
     {
@@ -1023,7 +1023,7 @@
       "id": "1l-UUCh6UHUpiy_wdHsg7iQ5pOtl_ySob6K96UAhcGT4",
       "name": "1. Agent",
       "modifiedTime": "2026-10-19T07:45:19.463Z",
-      "version": "1085",
+      "version": "1089",
       "path_lower": "/40 Quản lý làm việc nhóm/1-agent"
     },
     {
@@ -1034,7 +1034,7 @@
       "id": "1l8A5JticFW3FafKy2UtFNhyozOcM-MIRRPuIauiiWfE",
       "name": "5. Gộp khách hàng ",
       "modifiedTime": "2026-06-12T10:30:45.324Z",
-      "version": "230",
+      "version": "231",
       "path_lower": "/60 Quản lý khách hàng/5-gop-khach-hang"
     },
     {
@@ -1078,7 +1078,7 @@
       "id": "1miIkpnPmE7U6ii4hYBunhNHM4IysBKGgI_4P1jKUF_Y",
       "name": "3. Tag hội thoại",
       "modifiedTime": "2026-09-03T04:57:41.560Z",
-      "version": "221",
+      "version": "222",
       "path_lower": "/30 Tư vấn khách hàng/3-tag-hoi-thoai"
     },
     {
@@ -1122,7 +1122,7 @@
       "id": "1oI05UcmNxojQtEAPf5FVcEcSnIUvriukcuPrCZK87wA",
       "name": "5.1 Sản phẩm",
       "modifiedTime": "2026-06-17T03:37:46.192Z",
-      "version": "287",
+      "version": "288",
       "path_lower": "/70 Quản lý đơn hàng/5-1-san-pham"
     },
     {
@@ -1199,7 +1199,7 @@
       "id": "1qyvefQkh2x5BAI4yA8LzO60Z5WL1ZTaiw24EykDPtUw",
       "name": "12. Google Analytics và Subiz",
       "modifiedTime": "2025-12-19T09:13:44.935Z",
-      "version": "206",
+      "version": "210",
       "path_lower": "/1000 Tổng hợp/12-google-analytics-va-subiz"
     },
     {
@@ -1320,7 +1320,7 @@
       "id": "1vUk76fP4g-JbKbZOzSp3x0hXTD6huvgOp_0TSMIn8y4",
       "name": "_1. Mẫu tin nhắn ZNS",
       "modifiedTime": "2026-01-22T07:01:09.306Z",
-      "version": "106",
+      "version": "107",
       "path_lower": "/100 Marketing/1-mau-tin-nhan-zns"
     },
     {
