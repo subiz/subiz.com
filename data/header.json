@@ -1,29 +1,18 @@
 {
   "version": 1,
-  "fetched": 1796031377380,
-  "updated": 1796031377380,
+  "fetched": 1796197949476,
+  "updated": 1796197949476,
   "entries": [
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
       "id": "1-LzATvsT-nKg9-7a6l80iWoYMklYyPClcdlF3NUkN1A",
       "name": "3. Quản lý nhiều website",
       "modifiedTime": "2026-10-22T10:16:41.749Z",
-      "version": "397",
+      "version": "398",
       "path_lower": "/1000 Tổng hợp/3-quan-ly-nhieu-website"
-    },
-    {
-      "mimeType": "application/vnd.google-apps.document",
-      "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
-      ],
-      "id": "1-QVWpOjtuVSAQRteKVXlpkfqskGsrmZ4yFb196Fdn3A",
-      "name": "Nhúng mã code Subiz vào website",
-      "modifiedTime": "2026-08-27T04:07:33.175Z",
-      "version": "259",
-      "path_lower": "/1000 Tổng hợp/nhung-ma-code-subiz-vao-website"
     },
     {
       "mimeType": "application/vnd.google-apps.document",
@@ -33,7 +22,7 @@
       "id": "1-bauw9Es2Zf3jpxy_pQdkwrEptR_ndIIC9GxhJD9VZA",
       "name": "1. Tích hợp đầu số",
       "modifiedTime": "2026-01-09T03:39:43.469Z",
-      "version": "1004",
+      "version": "1005",
       "path_lower": "/_90 Tổng đài điện thoại/1-tich-hop-dau-so"
     },
     {
@@ -55,18 +44,18 @@
       "id": "10CQaOZjfB9Gf3JQjW_kag6OttGqHS3Uofe-Lsl0FdaY",
       "name": "10. Chatbot kịch bản",
       "modifiedTime": "2026-05-23T06:52:13.161Z",
-      "version": "652",
+      "version": "653",
       "path_lower": "/50 Tự động hóa/10-chatbot-kich-ban"
     },
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
       "id": "11GYz3bubTa0zPr2J1rJJTS8JAwWCB8SwQs-y7yNq9iI",
       "name": "Thông tin cơ bản về Subiz",
       "modifiedTime": "2026-08-28T04:17:56.871Z",
-      "version": "221",
+      "version": "222",
       "path_lower": "/1000 Tổng hợp/thong-tin-co-ban-ve-subiz"
     },
     {
@@ -77,7 +66,7 @@
       "id": "11VmBLQspI0hluQIDggLRWEI3LTRWU6ZLo6X9sk9K5jE",
       "name": "_10. Kết nối website",
       "modifiedTime": "2026-10-01T09:39:25.779Z",
-      "version": "656",
+      "version": "657",
       "path_lower": "/20 Tích hợp kênh tương tác/10-ket-noi-website"
     },
     {
@@ -116,13 +105,35 @@
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
+      ],
+      "id": "166BDk3vj2wO2b-yHWWrf6AqvPK4YG1_PEN-YVjnJvOE",
+      "name": "_Ẩn bình luận TikTok",
+      "modifiedTime": "2026-12-02T07:47:24.048Z",
+      "version": "7",
+      "path_lower": "/1000 Tổng hợp/an-binh-luan-tiktok"
+    },
+    {
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
       "id": "169KmCakc1BchQkdVfhy4RsXhnCBobaqVGsDw8rTr8G8",
       "name": "_1. RAW Khám phá các chức năng chuyên sâu của Nhân viên AI",
       "modifiedTime": "2026-05-13T02:23:53.365Z",
-      "version": "415",
+      "version": "416",
       "path_lower": "/1000 Tổng hợp/1-raw-kham-pha-cac-chuc-nang-chuyen-sau-cua-nhan-vien-ai"
+    },
+    {
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
+      ],
+      "id": "16W0RaKCrEcfp7K9GZKXxE2IfGk8KBeQiG0WrNgqdP6I",
+      "name": "Chính sách thu phí WhatsApp Business API",
+      "modifiedTime": "2026-12-02T07:47:58.554Z",
+      "version": "7",
+      "path_lower": "/1000 Tổng hợp/chinh-sach-thu-phi-whatsapp-business-api"
     },
     {
       "mimeType": "application/vnd.google-apps.document",
@@ -132,7 +143,7 @@
       "id": "17sNt5a8-Op6VdjKTzSAqwEdNdystBvwBZGFE-dU-qzM",
       "name": "6.5 Thống kê phiếu ghi",
       "modifiedTime": "2026-03-25T06:36:53.920Z",
-      "version": "65",
+      "version": "67",
       "path_lower": "/80 Thống kê báo cáo/6-5-thong-ke-phieu-ghi"
     },
     {
@@ -160,12 +171,12 @@
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
       "id": "1ATMHOI9d9WzSkRi5ko-OR9Lwii2xGfW_8G_VeeSw6Yc",
       "name": "_Định nghĩa 1 số thuật ngữ sử dụng riêng cho đội ngũ Subiz (chờ e Tech check lại)",
       "modifiedTime": "2026-06-09T04:21:35.550Z",
-      "version": "19",
+      "version": "20",
       "path_lower": "/1000 Tổng hợp/dinh-nghia-1-so-thuat-ngu-su-dung-rieng-cho-doi-ngu-subiz-cho-e-tech-check-lai"
     },
     {
@@ -204,12 +215,12 @@
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
       "id": "1DZemsi05NBnyxtobDr3Qha6IRlLt0euZl8PMyuhI6Jo",
       "name": "_Giải thích thuật ngữ trên Subiz (chờ a Tech check lại) ",
       "modifiedTime": "2026-06-09T04:13:15.670Z",
-      "version": "12",
+      "version": "13",
       "path_lower": "/1000 Tổng hợp/giai-thich-thuat-ngu-tren-subiz-cho-a-tech-check-lai"
     },
     {
@@ -226,12 +237,12 @@
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
       "id": "1EQ-FqfIR9kA5-g-C_4H4ExpRUSEWN6BXN25mtXKoyrY",
       "name": "_ Tính năng tính phí riêng",
       "modifiedTime": "2026-04-01T10:54:05.729Z",
-      "version": "99",
+      "version": "100",
       "path_lower": "/1000 Tổng hợp/tinh-nang-tinh-phi-rieng"
     },
     {
@@ -242,8 +253,19 @@
       "id": "1EX57pG0Jx9dUyaWQDEwoBRcNCkiC71lEYBxSxI9ZwAI",
       "name": "index",
       "modifiedTime": "2026-01-22T11:30:51.796Z",
-      "version": "65",
+      "version": "67",
       "path_lower": "/index"
+    },
+    {
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
+      ],
+      "id": "1FBrG9cpANWZTJqcuLbg8Iza9YrPcWeV7IvdpGsJivQQ",
+      "name": "Đồng bộ sản phẩm hiệu quả lên Subiz với JSON-LD",
+      "modifiedTime": "2026-12-02T07:48:03.266Z",
+      "version": "7",
+      "path_lower": "/1000 Tổng hợp/dong-bo-san-pham-hieu-qua-len-subiz-voi-json-ld"
     },
     {
       "mimeType": "application/vnd.google-apps.document",
@@ -281,24 +303,24 @@
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
-      "id": "1GByGD6lKOvJiIw2tMmO2Ktqe2_1JKiQVzV_vAhhPDMY",
-      "name": "Đồng bộ sản phẩm hiệu quả lên Subiz với JSON-LD",
-      "modifiedTime": "2026-08-03T08:28:25.067Z",
-      "version": "170",
-      "path_lower": "/1000 Tổng hợp/dong-bo-san-pham-hieu-qua-len-subiz-voi-json-ld"
+      "id": "1GQ_HwZgqwaUktDk954RU5jupfuOkOxURKON3aiKLdG0",
+      "name": "Nhúng mã code Subiz vào website",
+      "modifiedTime": "2026-12-02T07:48:21.702Z",
+      "version": "7",
+      "path_lower": "/1000 Tổng hợp/nhung-ma-code-subiz-vao-website"
     },
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
-      "id": "1HLgVhVOgdWs75bKovoGFNBWiSzkSEiYoWiKqkcqu7gg",
-      "name": "Bật thông báo Subiz trên máy tính",
-      "modifiedTime": "2026-02-12T09:56:10.193Z",
-      "version": "48",
-      "path_lower": "/1000 Tổng hợp/bat-thong-bao-subiz-tren-may-tinh"
+      "id": "1IEE1fMkDxsv0ZZMpF7ABSceFQGSXsYEwIzV_QlMFEeY",
+      "name": "Nhân viên AI hỏi thăm lại thông minh",
+      "modifiedTime": "2026-12-02T07:48:27.358Z",
+      "version": "7",
+      "path_lower": "/1000 Tổng hợp/nhan-vien-ai-hoi-tham-lai-thong-minh"
     },
     {
       "mimeType": "application/vnd.google-apps.document",
@@ -319,7 +341,7 @@
       "id": "1IppYCSG_o3O8C2H3upyKoGrSmMgXkw8SBngFcbafZYA",
       "name": "11. Khắc phục sự cố",
       "modifiedTime": "2026-11-26T06:53:42.310Z",
-      "version": "691",
+      "version": "692",
       "path_lower": "/30 Tư vấn khách hàng/11-khac-phuc-su-co"
     },
     {
@@ -336,23 +358,12 @@
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
-      ],
-      "id": "1J7gT1rQrZ-Bvbsw0n_nE99WAKs7kjDcp6b7towJFQBE",
-      "name": "Bật thông báo Subiz trên mobile",
-      "modifiedTime": "2026-03-14T06:42:18.818Z",
-      "version": "40",
-      "path_lower": "/1000 Tổng hợp/bat-thong-bao-subiz-tren-mobile"
-    },
-    {
-      "mimeType": "application/vnd.google-apps.document",
-      "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
       "id": "1JlZ4ZIP5BShA4Hn9UIWFJyx-jwxOYY-755_ljQwcoGk",
       "name": "Nhân viên AI xử lý tình huống",
       "modifiedTime": "2026-05-23T17:37:16.107Z",
-      "version": "318",
+      "version": "319",
       "path_lower": "/1000 Tổng hợp/nhan-vien-ai-xu-ly-tinh-huong"
     },
     {
@@ -362,8 +373,8 @@
       ],
       "id": "1JmmlbduWflapsxg349UEsqIWYiri2qsTkJ2v0Pn78LQ",
       "name": "1. Quản lý hội thoại",
-      "modifiedTime": "2026-08-03T09:34:25.441Z",
-      "version": "1155",
+      "modifiedTime": "2026-12-02T02:42:55.484Z",
+      "version": "1164",
       "path_lower": "/30 Tư vấn khách hàng/1-quan-ly-hoi-thoai"
     },
     {
@@ -374,7 +385,7 @@
       "id": "1K0bpRZmSKc3zFZpmi9vgWdImVOa5XtZ2gmA9BmvVNPo",
       "name": "6.1 Thống kê lượng người dùng",
       "modifiedTime": "2025-12-17T08:29:38.829Z",
-      "version": "195",
+      "version": "196",
       "path_lower": "/80 Thống kê báo cáo/6-1-thong-ke-luong-nguoi-dung"
     },
     {
@@ -391,24 +402,35 @@
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
       "id": "1Ksc7Fb2DtiS9bDNNxGOUqldgX6SwjU3znWTP92YbFBQ",
       "name": "Mã tài khoản Subiz",
       "modifiedTime": "2026-10-01T09:41:36.266Z",
-      "version": "55",
+      "version": "56",
       "path_lower": "/1000 Tổng hợp/ma-tai-khoan-subiz"
     },
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
       "id": "1KuuR4jJos13SLYjvDFsd33amzaixMNEcu-0_jQyob44",
       "name": "2 Tự động thu thập thông tin khách",
       "modifiedTime": "2025-07-03T08:16:25.866Z",
-      "version": "165",
+      "version": "166",
       "path_lower": "/1000 Tổng hợp/2-tu-dong-thu-thap-thong-tin-khach"
+    },
+    {
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
+      ],
+      "id": "1LNjWYJPo3mLVaFSSVe-IZpndbvnuihRQWnQNMhGkOe0",
+      "name": "Các cách phân phối hội thoại",
+      "modifiedTime": "2026-12-02T07:47:54.530Z",
+      "version": "7",
+      "path_lower": "/1000 Tổng hợp/cac-cach-phan-phoi-hoi-thoai"
     },
     {
       "mimeType": "application/vnd.google-apps.document",
@@ -418,7 +440,7 @@
       "id": "1Lwxf741tGtBt-9Ppar2lpKohySJfLpAEEaw-73rKWbk",
       "name": "30. Fanpage",
       "modifiedTime": "2026-10-22T04:46:02.328Z",
-      "version": "707",
+      "version": "708",
       "path_lower": "/20 Tích hợp kênh tương tác/30-fanpage"
     },
     {
@@ -435,13 +457,13 @@
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
-      "id": "1Me3q0kNmFFc_n1-qtjHwKnKDZPvioT3VvWdKmfSSqGg",
-      "name": "Chính sách thu phí WhatsApp Business API",
-      "modifiedTime": "2026-10-07T02:19:28.677Z",
-      "version": "60",
-      "path_lower": "/1000 Tổng hợp/chinh-sach-thu-phi-whatsapp-business-api"
+      "id": "1MiQWGp3ZwY6D19Jn1cY9XZ713sNdMxNIapUv5a32XZA",
+      "name": "Hoàn thành hội thoại là gì?",
+      "modifiedTime": "2026-12-02T07:48:32.222Z",
+      "version": "7",
+      "path_lower": "/1000 Tổng hợp/hoan-thanh-hoi-thoai-la-gi"
     },
     {
       "mimeType": "application/vnd.google-apps.document",
@@ -473,7 +495,7 @@
       "id": "1OdHzD1ypMK04ZaPeDe9WZFdztesSjeaHbelvFjaONcM",
       "name": "_4. Chiến dịch telesales",
       "modifiedTime": "2026-01-08T09:03:13.432Z",
-      "version": "193",
+      "version": "195",
       "path_lower": "/_90 Tổng đài điện thoại/4-chien-dich-telesales"
     },
     {
@@ -528,7 +550,7 @@
       "id": "1RZ6IzxH8vwlJLjVO84iWmKNy-kbps4M15iNmUU-iojY",
       "name": "55. Instagram",
       "modifiedTime": "2026-10-22T08:13:07.634Z",
-      "version": "304",
+      "version": "305",
       "path_lower": "/20 Tích hợp kênh tương tác/55-instagram"
     },
     {
@@ -545,12 +567,12 @@
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
       "id": "1Sp0FEOMowB_aPuTOfsJ49AEAKdu9NbG26Dl78zqo3c8",
       "name": "4. Quản lý nhiều Fanpage",
       "modifiedTime": "2026-10-22T09:56:21.753Z",
-      "version": "463",
+      "version": "465",
       "path_lower": "/1000 Tổng hợp/4-quan-ly-nhieu-fanpage"
     },
     {
@@ -572,19 +594,8 @@
       "id": "1UIR85B4ku1vxrHB5Z-9cUHDvU8cZEpXfq5fHsvY5FMA",
       "name": "1.  Subiz live",
       "modifiedTime": "2026-02-09T07:29:09.967Z",
-      "version": "399",
+      "version": "400",
       "path_lower": "/60 Quản lý khách hàng/1-subiz-live"
-    },
-    {
-      "mimeType": "application/vnd.google-apps.document",
-      "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
-      ],
-      "id": "1UjfxpYSpVymxVgoKJUGWIr54LgAsRDeUXOZaiYDLCGk",
-      "name": "Hoàn thành hội thoại là gì?",
-      "modifiedTime": "2026-03-14T06:41:12.791Z",
-      "version": "28",
-      "path_lower": "/1000 Tổng hợp/hoan-thanh-hoi-thoai-la-gi"
     },
     {
       "mimeType": "application/vnd.google-apps.document",
@@ -605,19 +616,8 @@
       "id": "1VXMvo1sJiWr9ydHrwVaH_H7HWzqK8PHlVez7KhDyDPQ",
       "name": "3. Khách hàng tiềm năng",
       "modifiedTime": "2026-09-16T08:11:27.631Z",
-      "version": "601",
+      "version": "603",
       "path_lower": "/60 Quản lý khách hàng/3-khach-hang-tiem-nang"
-    },
-    {
-      "mimeType": "application/vnd.google-apps.document",
-      "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
-      ],
-      "id": "1VY-QbC13JriM91hi-s0zAf9uqp8MShfPnlNPFdgqVeg",
-      "name": "_Ẩn bình luận TikTok",
-      "modifiedTime": "2026-08-13T10:28:31.668Z",
-      "version": "19",
-      "path_lower": "/1000 Tổng hợp/an-binh-luan-tiktok"
     },
     {
       "mimeType": "application/vnd.google-apps.document",
@@ -666,12 +666,12 @@
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
       "id": "1Wb5T0TTreXpp2kicYeo81D8owbTkmv7kiTJ54wzWF-E",
       "name": "Hướng dẫn tạo mẫu ZBS",
       "modifiedTime": "2026-04-28T10:58:18.447Z",
-      "version": "196",
+      "version": "197",
       "path_lower": "/1000 Tổng hợp/huong-dan-tao-mau-zbs"
     },
     {
@@ -684,17 +684,6 @@
       "modifiedTime": "2025-12-17T08:55:36.776Z",
       "version": "65",
       "path_lower": "/80 Thống kê báo cáo/6-3-thong-ke-cuoc-goi"
-    },
-    {
-      "mimeType": "application/vnd.google-apps.document",
-      "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
-      ],
-      "id": "1YQorzgJfzDMErl1auhVkXrzu1w7DbKyqyp3pTmkyGEE",
-      "name": "Các cách phân phối hội thoại",
-      "modifiedTime": "2026-05-14T03:27:51.749Z",
-      "version": "464",
-      "path_lower": "/1000 Tổng hợp/cac-cach-phan-phoi-hoi-thoai"
     },
     {
       "mimeType": "application/vnd.google-apps.document",
@@ -737,7 +726,7 @@
       "id": "1_bJYBgDYFk8MtN2MBxR54oUSj3_GYhbJLrpjHnr9_tM",
       "name": "2. Sử dụng tổng đài",
       "modifiedTime": "2025-11-05T08:29:40.964Z",
-      "version": "474",
+      "version": "477",
       "path_lower": "/_90 Tổng đài điện thoại/2-su-dung-tong-dai"
     },
     {
@@ -750,17 +739,6 @@
       "modifiedTime": "2026-04-06T03:57:05.606Z",
       "version": "265",
       "path_lower": "/40 Quản lý làm việc nhóm/1-1-gio-lam-viec"
-    },
-    {
-      "mimeType": "application/vnd.google-apps.document",
-      "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
-      ],
-      "id": "1_qmSOHu1D7WnBDJf2QqdWByLBtP5gn-R-frHNP5YYgc",
-      "name": "Phân biệt agent thành viên và agent phụ trách hội thoại",
-      "modifiedTime": "2026-04-16T09:08:41.121Z",
-      "version": "237",
-      "path_lower": "/1000 Tổng hợp/phan-biet-agent-thanh-vien-va-agent-phu-trach-hoi-thoai"
     },
     {
       "mimeType": "application/vnd.google-apps.document",
@@ -787,34 +765,34 @@
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
-      "id": "1bHIcuEd7_V20EWstutZERJOxBj_zduryX3139KX6aJk",
-      "name": "_Hỏi thăm lại thông minh dùng workflow",
-      "modifiedTime": "2026-02-02T10:54:29.861Z",
-      "version": "91",
-      "path_lower": "/1000 Tổng hợp/hoi-tham-lai-thong-minh-dung-workflow"
+      "id": "1bVnZMlmreWRbeaSCxacxh72y1CG1OxBWu2Yttah8wJQ",
+      "name": "Tối ưu chi phí AI Auto Collect",
+      "modifiedTime": "2026-12-02T07:48:09.149Z",
+      "version": "7",
+      "path_lower": "/1000 Tổng hợp/toi-uu-chi-phi-ai-auto-collect"
     },
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
       "id": "1bXEbP_2qnSye-aY68xkuIh0eFxKTu425cs8G7iRipSM",
       "name": "Giải thích thuật ngữ trên Subiz ",
       "modifiedTime": "2026-08-18T02:01:28.498Z",
-      "version": "508",
+      "version": "509",
       "path_lower": "/1000 Tổng hợp/giai-thich-thuat-ngu-tren-subiz"
     },
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
       "id": "1bcqIHUI_NiA8mR1E9dn8R9FbkCrDb8D717of9ziVWvA",
       "name": "Nhân viên AI kết nối với hệ thống của doanh nghiệp ",
       "modifiedTime": "2026-11-05T04:56:16.900Z",
-      "version": "167",
+      "version": "168",
       "path_lower": "/1000 Tổng hợp/nhan-vien-ai-ket-noi-voi-he-thong-cua-doanh-nghiep"
     },
     {
@@ -836,7 +814,7 @@
       "id": "1dX02WpxrJYs960WCuoSp9iQWSDdcLO_uvMSak0nRl0o",
       "name": "50. Zalo Cá nhân",
       "modifiedTime": "2026-11-13T09:06:01.222Z",
-      "version": "894",
+      "version": "896",
       "path_lower": "/20 Tích hợp kênh tương tác/50-zalo-ca-nhan"
     },
     {
@@ -847,7 +825,7 @@
       "id": "1dwAnTeee-sYbRKXQGDmXsI1zLJhYPzQ5243Q8y6M7Lg",
       "name": "30. Popup",
       "modifiedTime": "2026-04-15T07:07:20.621Z",
-      "version": "495",
+      "version": "496",
       "path_lower": "/50 Tự động hóa/30-popup"
     },
     {
@@ -875,12 +853,12 @@
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
       "id": "1fKJBuO83GdCxZEqasFuYgljt3zkLGbOWAB4-H1dZ4Uw",
       "name": "Kịch bản tự động cho bài quảng cáo Facebook",
       "modifiedTime": "2026-09-24T09:53:59.178Z",
-      "version": "1141",
+      "version": "1142",
       "path_lower": "/1000 Tổng hợp/kich-ban-tu-dong-cho-bai-quang-cao-facebook"
     },
     {
@@ -891,18 +869,18 @@
       "id": "1fWHC49ySnXzP8_hqmBHNVf0tIolYf_a6gIDTRbS5ssc",
       "name": "_Bảng tính năng",
       "modifiedTime": "2026-05-25T07:40:06.383Z",
-      "version": "357",
+      "version": "358",
       "path_lower": "/10 Làm quen với Subiz/bang-tinh-nang"
     },
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
       "id": "1fZRamcfwsGYkca0GfQ2SS2bs0Jygih4Uy-g6OCnUxgU",
       "name": "_ Mẫu kịch bản Chu trình ",
       "modifiedTime": "2026-09-03T10:29:45.092Z",
-      "version": "495",
+      "version": "496",
       "path_lower": "/1000 Tổng hợp/mau-kich-ban-chu-trinh"
     },
     {
@@ -924,7 +902,7 @@
       "id": "1fzoGVEC-SUMUNq4WwpL6z7dAIFH0DPkVYtv6bAUvcz4",
       "name": "65. Tổng đài",
       "modifiedTime": "2026-11-30T09:03:22.760Z",
-      "version": "460",
+      "version": "462",
       "path_lower": "/20 Tích hợp kênh tương tác/65-tong-dai"
     },
     {
@@ -952,12 +930,12 @@
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
       "id": "1hGcbZOEllQ9LgCU3X1H8EwNjqGHXZ_t01NWidTnkNEk",
       "name": "10. Tích hợp app mobile",
       "modifiedTime": "2026-01-08T09:38:43.228Z",
-      "version": "137",
+      "version": "138",
       "path_lower": "/1000 Tổng hợp/10-tich-hop-app-mobile"
     },
     {
@@ -985,6 +963,17 @@
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
+      ],
+      "id": "1idLkMcXWy1Jz15iV3_g0WfAViLdhg-11BLKxJKnNpC8",
+      "name": "Bật thông báo Subiz trên máy tính",
+      "modifiedTime": "2026-12-02T07:47:43.419Z",
+      "version": "7",
+      "path_lower": "/1000 Tổng hợp/bat-thong-bao-subiz-tren-may-tinh"
+    },
+    {
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
         "1LllTe8n9sn9h-g92mFoeLVUa9SCcmROf"
       ],
       "id": "1jCYIsarPIgVlc43DW_TKXcBbFCok1-PgkJgG0t0dJfo",
@@ -996,12 +985,23 @@
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
+      ],
+      "id": "1jdR8auGXJluuMSQhJ3sz1XN2lO-_7lhQvN9lRgNefBk",
+      "name": "Phân biệt agent thành viên và agent phụ trách hội thoại",
+      "modifiedTime": "2026-12-02T07:48:16.243Z",
+      "version": "7",
+      "path_lower": "/1000 Tổng hợp/phan-biet-agent-thanh-vien-va-agent-phu-trach-hoi-thoai"
+    },
+    {
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
       "id": "1jhEW1r0WbeKS5mkWO6i0riftV6gWWtiJ2Lr3iEDKlSw",
       "name": "Giao tài khoản Zalo cá nhân cho 1 nhân viên phụ trách",
       "modifiedTime": "2026-11-18T03:43:02.060Z",
-      "version": "113",
+      "version": "114",
       "path_lower": "/1000 Tổng hợp/giao-tai-khoan-zalo-ca-nhan-cho-1-nhan-vien-phu-trach"
     },
     {
@@ -1018,12 +1018,23 @@
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
+      ],
+      "id": "1ksFakMU-K0yl-AWJGmzJDG8hNCQbNou_hSFrM95Rwa4",
+      "name": "Bật thông báo Subiz trên mobile",
+      "modifiedTime": "2026-12-02T07:47:48.890Z",
+      "version": "7",
+      "path_lower": "/1000 Tổng hợp/bat-thong-bao-subiz-tren-mobile"
+    },
+    {
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
         "1jVgjCnbl24w91yzI2asZlan2IA8kPrNK"
       ],
       "id": "1l-UUCh6UHUpiy_wdHsg7iQ5pOtl_ySob6K96UAhcGT4",
       "name": "1. Agent",
       "modifiedTime": "2026-10-19T07:45:19.463Z",
-      "version": "1089",
+      "version": "1092",
       "path_lower": "/40 Quản lý làm việc nhóm/1-agent"
     },
     {
@@ -1034,29 +1045,29 @@
       "id": "1l8A5JticFW3FafKy2UtFNhyozOcM-MIRRPuIauiiWfE",
       "name": "5. Gộp khách hàng ",
       "modifiedTime": "2026-06-12T10:30:45.324Z",
-      "version": "231",
+      "version": "232",
       "path_lower": "/60 Quản lý khách hàng/5-gop-khach-hang"
     },
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
       "id": "1lWGTXE7KYl3Ui5PXtCWOBrSXRWWNKS1_ptDPMqfL-ys",
       "name": "_ Mẫu kịch bản Chatbot Auto",
       "modifiedTime": "2026-05-09T06:41:43.449Z",
-      "version": "42",
+      "version": "43",
       "path_lower": "/1000 Tổng hợp/mau-kich-ban-chatbot-auto"
     },
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
       "id": "1mPoF0jSFmO9GLYi_qQHb7eMVy0rzREqzf4szj_ZSsP4",
       "name": "Khám phá các chức năng của Nhân viên AI",
       "modifiedTime": "2026-10-15T10:11:42.186Z",
-      "version": "666",
+      "version": "667",
       "path_lower": "/1000 Tổng hợp/kham-pha-cac-chuc-nang-cua-nhan-vien-ai"
     },
     {
@@ -1089,7 +1100,7 @@
       "id": "1n7GLAgO2avrROigIX2er6QwU7SKP92QIkeD6_cVO87c",
       "name": "22. Chu trình",
       "modifiedTime": "2026-05-27T04:08:31.343Z",
-      "version": "213",
+      "version": "215",
       "path_lower": "/50 Tự động hóa/22-chu-trinh"
     },
     {
@@ -1128,12 +1139,12 @@
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
       "id": "1oL7RVULspimElhO2Wol7Eis7soDCsUWNTDeKFMaLQm8",
       "name": "8. SDK tuỳ chỉnh cửa sổ chat  ",
       "modifiedTime": "2026-09-04T04:15:10.700Z",
-      "version": "244",
+      "version": "245",
       "path_lower": "/1000 Tổng hợp/8-sdk-tuy-chinh-cua-so-chat"
     },
     {
@@ -1150,12 +1161,12 @@
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
       "id": "1pHUxvbIf_zatPYj9kuWnMBK85qNExjLLgu1hiU1PpJ8",
       "name": "Mail báo cáo hoạt động hàng tuần ",
       "modifiedTime": "2026-03-31T03:43:31.971Z",
-      "version": "156",
+      "version": "157",
       "path_lower": "/1000 Tổng hợp/mail-bao-cao-hoat-dong-hang-tuan"
     },
     {
@@ -1166,7 +1177,7 @@
       "id": "1qP3gHGJ7WFBn3pQzUDuIOMz_JpqDWORrEJ2d0HZbOKY",
       "name": "9. Nhân viên AI",
       "modifiedTime": "2026-10-08T10:08:13.271Z",
-      "version": "1239",
+      "version": "1241",
       "path_lower": "/50 Tự động hóa/9-nhan-vien-ai"
     },
     {
@@ -1183,23 +1194,34 @@
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
       "id": "1qQHUTaq7edbZ7KeHyC26-vsTJ9wkpej_2S4lMOyEP2c",
       "name": "Tag và nhãn khác gì nhau",
       "modifiedTime": "2026-04-15T03:06:51.139Z",
-      "version": "157",
+      "version": "158",
       "path_lower": "/1000 Tổng hợp/tag-va-nhan-khac-gi-nhau"
     },
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
+      ],
+      "id": "1qnLPPVfd9rGLq2ugMB6AfIqCd08UXksCrCgl-0vSEIM",
+      "name": "_Hỏi thăm lại thông minh dùng workflow",
+      "modifiedTime": "2026-12-02T07:47:38.775Z",
+      "version": "8",
+      "path_lower": "/1000 Tổng hợp/hoi-tham-lai-thong-minh-dung-workflow"
+    },
+    {
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
       "id": "1qyvefQkh2x5BAI4yA8LzO60Z5WL1ZTaiw24EykDPtUw",
       "name": "12. Google Analytics và Subiz",
       "modifiedTime": "2025-12-19T09:13:44.935Z",
-      "version": "210",
+      "version": "212",
       "path_lower": "/1000 Tổng hợp/12-google-analytics-va-subiz"
     },
     {
@@ -1227,24 +1249,13 @@
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
       "id": "1sfylo8J-c-ICAAGll7kVa4w4ZdUnjdnBj5V3pOkFmeY",
       "name": "Xem lại lịch sử chat trên cửa sổ chat Subiz ",
       "modifiedTime": "2026-09-22T03:22:51.959Z",
-      "version": "77",
+      "version": "78",
       "path_lower": "/1000 Tổng hợp/xem-lai-lich-su-chat-tren-cua-so-chat-subiz"
-    },
-    {
-      "mimeType": "application/vnd.google-apps.document",
-      "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
-      ],
-      "id": "1svYIgAXCWaLHnCKBPW0dN1OH9RE-a4Pd9wXo0w-Ah90",
-      "name": "Nhân viên AI hỏi thăm lại thông minh",
-      "modifiedTime": "2026-04-17T08:15:34.623Z",
-      "version": "76",
-      "path_lower": "/1000 Tổng hợp/nhan-vien-ai-hoi-tham-lai-thong-minh"
     },
     {
       "mimeType": "application/vnd.google-apps.document",
@@ -1260,12 +1271,12 @@
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
       "id": "1thI1zmrkIWJHoCzQSqcgIxEJNygTpFH2YRTu0LVmZhs",
       "name": "_Pricing ",
       "modifiedTime": "2026-05-26T03:08:56.492Z",
-      "version": "245",
+      "version": "246",
       "path_lower": "/1000 Tổng hợp/pricing"
     },
     {
@@ -1326,12 +1337,12 @@
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
       "id": "1wwlUKgp8OppdHv1vcaOB_g8WwJhYK4m8p-QeMpa3LS0",
       "name": "_ 3. Chiến dịch Telesale",
       "modifiedTime": "2026-04-16T09:02:14.896Z",
-      "version": "17",
+      "version": "18",
       "path_lower": "/1000 Tổng hợp/3-chien-dich-telesale"
     },
     {
@@ -1342,7 +1353,7 @@
       "id": "1xNBdYS-gXidhuIFiuzeuwvrnNhFtaRK2_-MGkPjZxrM",
       "name": "_README",
       "modifiedTime": "2026-08-03T09:39:48.262Z",
-      "version": "508",
+      "version": "512",
       "path_lower": "/readme"
     },
     {
@@ -1355,6 +1366,17 @@
       "modifiedTime": "2026-04-06T08:34:00.407Z",
       "version": "53",
       "path_lower": "/110 Ứng dụng nâng cao/20-ghi-nhan-su-kien-tren-subiz"
+    },
+    {
+      "mimeType": "application/vnd.google-apps.document",
+      "parents": [
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
+      ],
+      "id": "1y7cFxOJDndokYTVMoxveiKDZu5-6LlK2SeAnAjiQrJY",
+      "name": "Vì sao hội thoại trên Subiz được tự động hoàn thành?",
+      "modifiedTime": "2026-12-02T07:47:14.498Z",
+      "version": "8",
+      "path_lower": "/1000 Tổng hợp/vi-sao-hoi-thoai-tren-subiz-duoc-tu-dong-hoan-thanh"
     },
     {
       "mimeType": "application/vnd.google-apps.document",
@@ -1381,35 +1403,13 @@
     {
       "mimeType": "application/vnd.google-apps.document",
       "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
-      ],
-      "id": "1zafqp0I2lGzWD6xQdEs0A95fTAf0eBtUQIV9GoZDVTU",
-      "name": "Tối ưu chi phí AI Auto Collect",
-      "modifiedTime": "2026-10-08T10:29:23.559Z",
-      "version": "23",
-      "path_lower": "/1000 Tổng hợp/toi-uu-chi-phi-ai-auto-collect"
-    },
-    {
-      "mimeType": "application/vnd.google-apps.document",
-      "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
+        "13WLWcz4tVftgXFCYSlSYecFh1CpBhH2s"
       ],
       "id": "1zg8M61k4WMqBrQbfIU-XSHawGNMlGblPOh1I6_wcMes",
       "name": "6. Hỗ trợ khách trong Lễ Tết ",
       "modifiedTime": "2026-03-27T02:43:42.992Z",
-      "version": "240",
+      "version": "242",
       "path_lower": "/1000 Tổng hợp/6-ho-tro-khach-trong-le-tet"
-    },
-    {
-      "mimeType": "application/vnd.google-apps.document",
-      "parents": [
-        "1iPEOm9T1vmPnJEn1qDARhX2EOiy7i2nH"
-      ],
-      "id": "1zpHnnmzcRu0faiJ2bH4i0AdvDlsVtGGx88JwwDCyCUQ",
-      "name": "Vì sao hội thoại trên Subiz được tự động hoàn thành?",
-      "modifiedTime": "2026-07-28T04:43:46.199Z",
-      "version": "42",
-      "path_lower": "/1000 Tổng hợp/vi-sao-hoi-thoai-tren-subiz-duoc-tu-dong-hoan-thanh"
     }
   ],
   "video_mapping": {

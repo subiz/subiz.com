@@ -24,6 +24,38 @@ const config = {
 			{
 				redirects: [
 					{
+						to: '/1650757486-bat-thong-bao-subiz-tren-may-tinh',
+						from: ['/1856216042-bat-thong-bao-subiz-tren-may-tinh'],
+					},
+					{
+						to: '/1993838013-bat-thong-bao-subiz-tren-mobile',
+						from: ['/366663380-bat-thong-bao-subiz-tren-mobile'],
+					},
+					{
+						to: '/1652749777-chinh-sach-thu-phi-whatsapp-business-api',
+						from: ['/596785414-chinh-sach-thu-phi-whatsapp-business-api'],
+					},
+					{
+						to: '/158784942-dong-bo-san-pham-hieu-qua-len-subiz-voi-json-ld',
+						from: ['/706493308-dong-bo-san-pham-hieu-qua-len-subiz-voi-json-ld'],
+					},
+					{
+						to: '/841240379-hoan-thanh-hoi-thoai-la-gi',
+						from: ['/265031674-hoan-thanh-hoi-thoai-la-gi'],
+					},
+					{
+						to: '/1377061259-phan-biet-agent-thanh-vien-va-agent-phu-trach-hoi-thoai',
+						from: ['/886031833-phan-biet-agent-thanh-vien-va-agent-phu-trach-hoi-thoai'],
+					},
+					{
+						to: '/584223592-toi-uu-chi-phi-ai-auto-collect',
+						from: ['/1328081089-toi-uu-chi-phi-ai-auto-collect'],
+					},
+					{
+						to: '/936258922-vi-sao-hoi-thoai-tren-subiz-duoc-tu-dong-hoan-thanh',
+						from: ['/664059940-vi-sao-hoi-thoai-tren-subiz-duoc-tu-dong-hoan-thanh'],
+					},
+					{
 						to: '/587325543-phieu-ghi-ticket',
 						from: ['/587325543-phieu-ghi-cham-soc-khach-hang'],
 					},
@@ -122,8 +154,11 @@ const config = {
 						from: ['/33314021-ban-giao-truoc-khi-agent-nghi', '/33314021-xu-ly-khi-co-nhan-vien-nghi-viec-tren-subiz'],
 					},
 					{
-						to: '/21395065-nhung-ma-code-subiz-vao-website',
-						from: ['/21395065-nhung-ma-vao-giao-dien-website'],
+						to: '/1181424137-nhung-ma-code-subiz-vao-website',
+						from: [
+							'/21395065-nhung-ma-code-subiz-vao-website',
+							'/21395065-nhung-ma-vao-giao-dien-website',
+						],
 					},
 					{
 						to: '/1387158228-quan-ly-hoi-thoai',
@@ -148,8 +183,11 @@ const config = {
 					},
 
 					{
-						to: '/2015105931-nhan-vien-ai-hoi-tham-lai-thong-minh',
-						from: ['/2015105931-chatbot-ai-hoi-tham-lai-thong-minh'],
+						to: '/83590084-nhan-vien-ai-hoi-tham-lai-thong-minh',
+						from: [
+							'/2015105931-nhan-vien-ai-hoi-tham-lai-thong-minh',
+							'/2015105931-chatbot-ai-hoi-tham-lai-thong-minh',
+						],
 					},
 					{
 						to: '/698043010-nhan-vien-ai',
@@ -164,8 +202,12 @@ const config = {
 						],
 					},
 					{
-						to: '/1652325030-cac-cach-phan-phoi-hoi-thoai',
-						from: ['/1652325030-mau-rule-phan-phoi', '/1652325030-rule-phan-phoi-mau-tren-subiz'],
+						to: '/1806634622-cac-cach-phan-phoi-hoi-thoai',
+						from: [
+							'/1652325030-cac-cach-phan-phoi-hoi-thoai',
+							'/1652325030-mau-rule-phan-phoi',
+							'/1652325030-rule-phan-phoi-mau-tren-subiz',
+						],
 					},
 					{
 						to: '/959627293-kham-pha-cac-chuc-nang-cua-nhan-vien-ai',
